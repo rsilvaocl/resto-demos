@@ -247,7 +247,7 @@ footer{max-width:1040px;margin:20px auto 0;padding:34px 22px 46px;border-top:1px
     <div>
       <h4 class="f-title">Visítanos</h4>
       <div class="f-small">
-        <strong>Av. Consistorial 2211, Peñalolén</strong><br>
+        <strong><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-33.47745,-70.54332" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px dashed currentColor">📍 Av. Consistorial 2211, Peñalolén · Cómo llegar</a></strong><br>
         +56 9 6576 5003<br>
         Pedidos por WhatsApp, sin comisión de aplicaciones.
       </div>
@@ -306,7 +306,7 @@ const hoyKey = ["dom","lun","mar","mie","jue","vie","sab"][new Date().getDay()];
   document.getElementById("priceCell").textContent = abierto ? "0% comisión" : "Fuera de horario";
 })();
 
-document.getElementById("hours").innerHTML = "<li class=\"today\"><span>Lunes</span><span>13:00 – 23:00</span></li><li><span>Martes</span><span>13:00 – 23:00</span></li><li><span>Miércoles</span><span>13:00 – 23:00</span></li><li><span>Jueves</span><span>13:00 – 23:00</span></li><li><span>Viernes</span><span>13:00 – 00:00</span></li><li><span>Sábado</span><span>13:00 – 00:00</span></li><li><span>Domingo</span><span>13:00 – 22:00</span></li>";
+document.getElementById("hours").innerHTML = "<li><span>Lunes</span><span>13:00 – 23:00</span></li><li><span>Martes</span><span>13:00 – 23:00</span></li><li><span>Miércoles</span><span>13:00 – 23:00</span></li><li><span>Jueves</span><span>13:00 – 23:00</span></li><li class=\"today\"><span>Viernes</span><span>13:00 – 00:00</span></li><li><span>Sábado</span><span>13:00 – 00:00</span></li><li><span>Domingo</span><span>13:00 – 22:00</span></li>";
 
 /* menú */
 let idx = [];

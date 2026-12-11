@@ -247,7 +247,7 @@ footer{max-width:1040px;margin:20px auto 0;padding:34px 22px 46px;border-top:1px
     <div>
       <h4 class="f-title">Visítanos</h4>
       <div class="f-small">
-        <strong>Av. Grecia 8330, Peñalolén</strong><br>
+        <strong><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-33.47517,-70.54554" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px dashed currentColor">📍 Av. Grecia 8330, Peñalolén · Cómo llegar</a></strong><br>
         Pedidos por WhatsApp<br>
         Pedidos por WhatsApp, sin comisión de aplicaciones.
       </div>
@@ -306,7 +306,7 @@ const hoyKey = ["dom","lun","mar","mie","jue","vie","sab"][new Date().getDay()];
   document.getElementById("priceCell").textContent = abierto ? "0% comisión" : "Fuera de horario";
 })();
 
-document.getElementById("hours").innerHTML = "<li class=\"today\"><span>Lunes</span><span>12:00 – 17:00</span></li><li><span>Martes</span><span>12:00 – 17:00</span></li><li><span>Miércoles</span><span>12:00 – 17:00</span></li><li><span>Jueves</span><span>12:00 – 17:00</span></li><li><span>Viernes</span><span>12:00 – 18:00</span></li><li><span>Sábado</span><span>12:00 – 18:00</span></li><li><span>Domingo</span><span>12:00 – 17:00</span></li>";
+document.getElementById("hours").innerHTML = "<li><span>Lunes</span><span>12:00 – 17:00</span></li><li><span>Martes</span><span>12:00 – 17:00</span></li><li><span>Miércoles</span><span>12:00 – 17:00</span></li><li><span>Jueves</span><span>12:00 – 17:00</span></li><li class=\"today\"><span>Viernes</span><span>12:00 – 18:00</span></li><li><span>Sábado</span><span>12:00 – 18:00</span></li><li><span>Domingo</span><span>12:00 – 17:00</span></li>";
 
 /* menú */
 let idx = [];

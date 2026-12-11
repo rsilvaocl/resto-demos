@@ -248,7 +248,7 @@ footer{max-width:1040px;margin:20px auto 0;padding:34px 22px 46px;border-top:1px
     <div>
       <h4 class="f-title">Visítanos</h4>
       <div class="f-small">
-        <strong>Exequiel Fernández 4285, Macul</strong><br>
+        <strong><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-33.48563,-70.60156" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px dashed currentColor">📍 Exequiel Fernández 4285, Macul · Cómo llegar</a></strong><br>
         +56 9 3580 9161<br>
         Encargos por WhatsApp, con fecha y hora de entrega.
       </div>
@@ -308,7 +308,7 @@ const hoyKey = ["dom","lun","mar","mie","jue","vie","sab"][new Date().getDay()];
   document.getElementById("priceCell").textContent = abierto ? "Encargo directo" : "Fuera de horario";
 })();
 
-document.getElementById("hours").innerHTML = "<li class=\"today\"><span>Lunes</span><span>08:00 – 20:00</span></li><li><span>Martes</span><span>08:00 – 20:00</span></li><li><span>Miércoles</span><span>08:00 – 20:00</span></li><li><span>Jueves</span><span>08:00 – 20:00</span></li><li><span>Viernes</span><span>08:00 – 20:00</span></li><li><span>Sábado</span><span>08:00 – 20:00</span></li><li><span>Domingo</span><span>09:00 – 14:00</span></li>";
+document.getElementById("hours").innerHTML = "<li><span>Lunes</span><span>08:00 – 20:00</span></li><li><span>Martes</span><span>08:00 – 20:00</span></li><li><span>Miércoles</span><span>08:00 – 20:00</span></li><li><span>Jueves</span><span>08:00 – 20:00</span></li><li class=\"today\"><span>Viernes</span><span>08:00 – 20:00</span></li><li><span>Sábado</span><span>08:00 – 20:00</span></li><li><span>Domingo</span><span>09:00 – 14:00</span></li>";
 
 /* menú */
 let idx = [];
